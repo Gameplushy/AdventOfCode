@@ -3,6 +3,6 @@ using AdventOfCode._2026;
 
 string[] lines = await File.ReadAllLinesAsync("input.txt");
 
-IDayPart day = new Day2Part2();
+IDayPart day = new Day3Part1();
 
 Console.WriteLine(day.Query(lines));
